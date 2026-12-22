@@ -19,6 +19,5 @@ jobs:
         uses: crazy-max/ghaction-github-labeler@v7
         with:
           defaults: .github/labels.yml
-          files:
-          - 'labels.yml'
+          files: 'labels.yml'
           dry-run: ${{ github.event_name == 'pull_request' }}
