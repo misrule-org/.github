@@ -17,6 +17,12 @@
 - name: "status: needs investigation"
   color: '#696295'
   description: "Requires research and sleuthing before it can move forward."
+- name: "status: needs documentation"
+  color: '#3F5873'
+  description: "This PR is either missing documentation or documentation needs changes."
+- name: "status: needs tests"
+  color: '#444D19'
+  description: "This PR is either missing tests or tests need changes."
 
 # Types
 - name: "type: bug"
