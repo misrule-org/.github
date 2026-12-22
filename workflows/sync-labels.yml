@@ -4,6 +4,7 @@ on:
   push:
     branches: [ "main" ]
     paths:
+      - 'labels.yml'
       - '.github/labels.yml'
       - '.github/workflows/labels.yml'
   pull_request:
