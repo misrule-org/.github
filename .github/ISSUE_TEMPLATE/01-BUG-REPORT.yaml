@@ -1,0 +1,55 @@
+name: Bug Report
+description: Use this to file a bug report on an existing feature that is broken or not behaving
+  correctly. Do not submit bug reports for missing features or suggestions.
+title: "[Bug]: "
+labels:
+  - "status: needs triage"
+  - "type: bug"
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Before submitting:
+        - Search for and contribute to existing bug reports on your issue, multiple issues are not
+        helpful as it splits knowledge and information regarding the bug.
+        - Record steps to reproduce the bug consistently. Avoid reporting one-off glitches which are
+        not reproducible.
+  - type: textarea
+    id: describe-the-bug
+    attributes:
+      label: Description
+      description: Use the template below to describe the bug in natural language.
+      placeholder: "I was trying to [goal/action] using [feature]. I thought it would [expected result], but instead [what actually happened]."
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: Share the minimal steps or logs needed to reproduce this
+      placeholder: |-
+        1. Go to...
+        2. Click on...
+        3. Observe error...
+    validations:
+      required: true
+  - type: dropdown
+    id: operating-system
+    attributes:
+      label: Operating System
+      description: Which platform does this affect?
+      options:
+        - macOS
+        - Linux
+        - Windows
+    validations:
+      required: true
+  - type: checkboxes
+    id: pre-flight-checks
+    attributes:
+      label: Pre-flight Checks
+      description: Confirm the following before submitting
+      options:
+        - label: I searched existing issues for duplicates
+          required: true
+        - label: I tested against the latest release
