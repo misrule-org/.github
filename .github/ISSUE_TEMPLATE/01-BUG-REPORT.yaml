@@ -6,19 +6,11 @@ labels:
   - "status: needs triage"
   - "type: bug"
 body:
-  - type: markdown
-    attributes:
-      value: >-
-        Before submitting:
-        - Search for and contribute to existing bug reports on your issue, multiple issues are not
-        helpful as it splits knowledge and information regarding the bug.
-        - Record steps to reproduce the bug consistently. Avoid reporting one-off glitches which are
-        not reproducible.
   - type: textarea
     id: describe-the-bug
     attributes:
       label: Description
-      description: Use the template below to describe the bug in natural language.
+      description: Use the template below to describe the issue. Include any relevant details like operating system or product details.
       placeholder: "I was trying to [goal/action] using [feature]. I thought it would [expected result], but instead [what actually happened]."
     validations:
       required: true
