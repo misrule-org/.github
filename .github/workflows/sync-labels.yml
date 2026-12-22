@@ -1,4 +1,4 @@
-name: github
+name: Sync Labels
 
 on:
   push:
