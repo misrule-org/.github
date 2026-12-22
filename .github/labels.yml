@@ -8,9 +8,6 @@
 - name: "status: blocked"
   color: '#6B4F43'
   description: "Can't move forward until something else is finished. See the comments."
-- name: "status: needs review"
-  color: '#3F5873'
-  description: "Waiting for review"
 - name: "status: waiting on author"
   color: '#bfb286'
   description: "Waiting for the author to respond"
