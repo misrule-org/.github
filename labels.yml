@@ -1,6 +1,6 @@
 # Status
 - name: "status: needs triage"
-  color: "#5D1D63"
+  color: "#5D1D62"
   description: "A maintainer needs to accept this and set a priority, or decline it."
 - name: "status: blocked"
   color: "#6B4F43"
