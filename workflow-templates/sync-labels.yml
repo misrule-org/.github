@@ -3,13 +3,9 @@ name: Sync Labels
 on:
   push:
     branches: [ $default-branch ]
-    paths:
-      - '.github/labels.yml'
-      - '.github/workflows/labels.yml'
+    paths: '.github/labels.yml'
   pull_request:
-    paths:
-      - '.github/labels.yml'
-      - '.github/workflows/labels.yml'
+    paths: '.github/labels.yml'
 
 jobs:
   labeler:
@@ -23,5 +19,5 @@ jobs:
         uses: crazy-max/ghaction-github-labeler@v7
         with:
           defaults: .github/labels.yml
-          files: .github/project-labels.yml
+          files: '.github/labels.yml'
           dry-run: ${{ github.event_name == 'pull_request' }}
