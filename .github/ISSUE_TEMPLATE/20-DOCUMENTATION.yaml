@@ -1,0 +1,23 @@
+name: Documentation Report
+description: Report missing or incorrect documentation in repository /docs, rust-doc, or any other form of documentation.
+title: "[Documentation]: "
+labels:
+  - "status: needs triage"
+  - "type: documentation"
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the type, location, and issue with the documentation.
+      placeholder: "The documentation at [link] is [incorrect/missing/needs updating]. It should read [suggestion]."
+    validations:
+      required: true
+  - type: checkboxes
+    id: pre-flight-checks
+    attributes:
+      label: Pre-flight Checks
+      description: Confirm the following before submitting
+      options:
+        - label: I searched existing issues for duplicates
+          required: true
