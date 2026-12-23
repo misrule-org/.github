@@ -1,13 +1,13 @@
 # Security
 
-The maintainers of this project take security seriously, and the reporting of potential security issues. If you beleive you have found a security vulnerability in any MISRULE repository, please report it to use as described below.
+The maintainers of this project take security seriously, and the reporting of potential security issues. If you believe you have found a security vulnerability in any MISRULE repository, please report it to use as described below.
 
 ## Reporting Security Issues
 
 > [!ATTENTION]
 > Please do *not* report security vulnerabilities through public GitHub repositories.
 
-Instead please report them to the project maintainers using [security@MISRULE.LIVE](mailto:security@MISRULE.LIVE).
+Instead, please report them to the project maintainers using [security@MISRULE.LIVE](mailto:security@MISRULE.LIVE).
 
 Please include the requested information listed below (as much as you can provide) to help us better understand the nature and scope of the possible issue:
 
