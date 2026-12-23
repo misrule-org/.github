@@ -40,9 +40,6 @@
 - name: "type: accessibility"
   color: '#ea683f'
   description: "An issue with accessibility"
-- name: "type: question"
-  color: '#E3B7A6'
-  description: "Need help with something."
 - name: "type: maintenance"
   color: '#76808C'
   description: "Upkeep such as updates, cleanup, or tests"
