@@ -25,17 +25,6 @@ body:
         3. Observe error...
     validations:
       required: true
-  - type: dropdown
-    id: operating-system
-    attributes:
-      label: Operating System
-      description: Which platform does this affect?
-      options:
-        - macOS
-        - Linux
-        - Windows
-    validations:
-      required: true
   - type: checkboxes
     id: pre-flight-checks
     attributes:
