@@ -1,0 +1,31 @@
+name: Accessibility Report
+description: Any kind of accessibility issue preventing users from engaging with exiting features, documentation, pages, or library.
+title: "[Accessibility]: "
+labels:
+  - "status: needs triage"
+  - "type: accessibility"
+body:
+  - type: markdown
+    id: instructions
+    attributes:
+      value: |
+        If you have any difficulty using this form or don't want to make a public report which may identify or reveal personal information, please reach out to [support@misrule.live](mailto:support@misrule.live) with your accessibility issue and your preferred method of communication so we may take the report.  
+
+        Accessibility reports are a first class issue and will be reviewed and responded to as soon as possible.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Please describe your accessibility issue or request in as much detail as you are comfortable sharing. Include any relevant WCAG or a11y guidelines if possible.
+      placeholder: "This [component/feature] is difficult to use because [contrast/color/touch/pointer/keyboard]."
+    validations:
+      required: true
+  - type: checkboxes
+    id: pre-flight-checks
+    attributes:
+      label: Pre-flight Checks
+      description: Confirm the following before submitting
+      options:
+        - label: I searched existing issues for duplicates
+          required: true
+        - label: I tested against the latest release
